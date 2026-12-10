@@ -9,7 +9,7 @@
 [data-colorway="jade"]{--bg:#f2e0db;--fg:#7b794d;--accent:#8979b1;--band-a:#7b794d;--band-b:#8979b1}
 
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:italic 400 1.25rem/1.6 var(--script);text-align:center}
+body{margin:0;background:var(--bg);color:var(--fg);font: 400 1.25rem/1.6 var(--script);text-align:center}
 a{color:var(--accent)}
 img{max-width:100%}
 .wrap{max-width:754px;margin:0 auto;padding:0 1rem}
@@ -17,7 +17,7 @@ img{max-width:100%}
 /* Header ornament bands */
 .bands{max-width:754px;margin:0 auto}
 .band{background-repeat:repeat-x;background-position:center}
-.band-a{height:28px;background-color:var(--band-a);background-image:url(../images/band-a.svg)}
+.band-a{height:131px;background-image:url(../images/wovenband.jpeg)}
 .band-b{height:18px;margin-top:10px;background-color:var(--band-b);background-image:url(../images/band-b.svg)}
 
 /* Names */

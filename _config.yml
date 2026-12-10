@@ -2,13 +2,13 @@ title: "North & Sierra"
 partner1: North
 partner2: Sierra
 wedding_date: 2027-09-25
-tagline: please join us for our wedding celebration on
+tagline: We're getting married on
 
 # navy | champagne | jade  (the three colorways of the original design)
 colorway: navy
 
 # Drop your photo into assets/images/ and point this at it
-hero_image: /assets/images/hero.svg
+hero_image: /assets/images/hero.jpg
 hero_alt: Sierra and North
 
 story_heading: Our Story
