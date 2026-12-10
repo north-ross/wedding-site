@@ -1,0 +1,12 @@
+---
+layout: page
+title: Gift Registry
+permalink: /registry/
+---
+<p>Your presence is the only present we need. If you would like to give a gift, please consider one of the registries below.</p>
+{% for r in site.data.registry %}
+<article class="card">
+  <h3>{{ r.name }}</h3>
+  <p><a class="button" href="{{ r.url }}">View Registry</a></p>
+</article>
+{% endfor %}

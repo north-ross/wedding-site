@@ -1,0 +1,10 @@
+- title: Hotel
+  body: |
+    The Beach Club at Cape Cod, Red River Beach, Harwich, MA 02646.
+
+    We have blocked a group of rooms. Use code **YOURCODE** when booking.
+  link_text: Visit Website
+  link_url: https://example.com/
+- title: Airport & Travel
+  body: |
+    The closest airport is Cape Cod Gateway Airport (HYA). Boston Logan (BOS) is about a 2 hour drive.

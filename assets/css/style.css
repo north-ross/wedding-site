@@ -1,0 +1,70 @@
+/* Colors: edit here, or switch `colorway` in _config.yml */
+:root{
+  --bg:#f8ebcc; --fg:#445c74; --accent:#a22c34;
+  --band-a:#445c74; --band-b:#a22c34;
+  --script:"Cormorant Garamond","Liberty BT",Georgia,serif;
+  --display:"Libre Caslon Condensed","Loverica",Georgia,serif;
+}
+[data-colorway="champagne"]{--bg:#f3e8d4;--fg:#8f7f66;--accent:#656f75;--band-a:#d9dbda;--band-b:#baa98e}
+[data-colorway="jade"]{--bg:#f2e0db;--fg:#7b794d;--accent:#8979b1;--band-a:#7b794d;--band-b:#8979b1}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:italic 400 1.25rem/1.6 var(--script);text-align:center}
+a{color:var(--accent)}
+img{max-width:100%}
+.wrap{max-width:754px;margin:0 auto;padding:0 1rem}
+
+/* Header ornament bands */
+.bands{max-width:754px;margin:0 auto}
+.band{background-repeat:repeat-x;background-position:center}
+.band-a{height:28px;background-color:var(--band-a);background-image:url(../images/band-a.svg)}
+.band-b{height:18px;margin-top:10px;background-color:var(--band-b);background-image:url(../images/band-b.svg)}
+
+/* Names */
+.names{margin:0;padding:1.2rem 1rem 0;font-weight:700}
+.name{display:block;font:700 3.2rem/1.15 var(--display);text-transform:uppercase;letter-spacing:.04em}
+.and{display:block;font:italic 400 1.5rem/1.4 var(--script)}
+
+/* Nav */
+.nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem 1.6rem;list-style:none;margin:1.8rem 0 2rem;padding:0;font-size:1.05rem}
+.nav a{color:var(--fg);text-decoration:none}
+.nav a:hover,.nav a.active{color:var(--accent)}
+
+/* Home */
+.hero{display:block;width:100%;max-width:684px;aspect-ratio:3/2;object-fit:cover;margin:0 auto}
+.intro{font-size:1.7rem;margin:2rem 0 0}
+.date{display:block;font-size:2.6rem;line-height:1.3;margin:.4rem 0 1.5rem}
+.story{max-width:34rem;margin:0 auto 2rem}
+
+/* Inner pages */
+.page-title{font:700 1.6rem/1.2 var(--display);text-transform:uppercase;letter-spacing:.1em;margin:0 0 .8rem}
+.divider{height:1px;margin:1.2rem auto 2rem;max-width:300px;background:linear-gradient(90deg,transparent,var(--fg),transparent);opacity:.5}
+.card{margin:0 0 2.5rem}
+.card h3,.member h3{font:700 1.3rem/1.3 var(--display);text-transform:uppercase;letter-spacing:.08em;margin:.2rem 0}
+.meta{margin:.2rem 0 .6rem;font-size:1.1rem}
+.member{display:flex;gap:1.5rem;align-items:center;text-align:left;margin:0 0 2.5rem}
+.member img{width:200px;height:200px;object-fit:cover;flex:none}
+.button{display:inline-block;background:var(--accent);color:#fff;font:400 1.05rem/1 var(--display);letter-spacing:.15em;padding:.85rem 1.4rem;border:0;text-decoration:none;cursor:pointer}
+.button:hover,.button:focus-visible{filter:brightness(.88)}
+
+/* FAQ */
+details{text-align:left;padding:1rem 0;border-bottom:1px solid color-mix(in srgb,var(--fg) 30%,transparent)}
+summary{cursor:pointer;font:700 1.05rem var(--display);letter-spacing:.06em}
+details div{margin-top:.5rem}
+
+/* RSVP form */
+.rsvp{text-align:left;display:grid;gap:1.2rem}
+.rsvp label{display:block}
+.rsvp input:not([type=radio]),.rsvp textarea{display:block;width:100%;margin-top:.3rem;padding:.6rem;font:inherit;color:var(--fg);background:transparent;border:1px solid var(--fg)}
+.rsvp fieldset{border:1px solid color-mix(in srgb,var(--fg) 40%,transparent);padding:1rem}
+.event-row{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem;align-items:baseline;margin:.6rem 0}
+.event-row span{flex:1 1 100%;font-style:normal;font-weight:500}
+.rsvp .button{justify-self:center}
+
+footer{margin:3rem 0 2rem;font-size:1rem;opacity:.8}
+
+@media (max-width:600px){
+  .name{font-size:2.4rem}
+  .member{flex-direction:column;text-align:center}
+  .nav{gap:.3rem 1rem;font-size:1rem}
+}

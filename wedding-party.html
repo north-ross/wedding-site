@@ -1,0 +1,15 @@
+---
+layout: page
+title: Wedding Party
+permalink: /wedding-party/
+---
+{% for m in site.data.party %}
+<article class="member">
+  {% if m.photo %}<img src="{{ m.photo | relative_url }}" alt="{{ m.name }}">{% endif %}
+  <div>
+    <h3>{{ m.name }}</h3>
+    <p class="meta">{{ m.title }}</p>
+    {{ m.bio | markdownify }}
+  </div>
+</article>
+{% endfor %}
