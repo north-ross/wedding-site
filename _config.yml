@@ -25,6 +25,6 @@ noindex: true
 
 # For https://USERNAME.github.io/REPO-NAME set baseurl: "/REPO-NAME". For USERNAME.github.io leave it empty.
 url: ""
-baseurl: "/wedding-site"
+baseurl: ""
 
 exclude: [README.md, Gemfile, Gemfile.lock, vendor]
