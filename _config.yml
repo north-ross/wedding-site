@@ -24,7 +24,7 @@ rsvp_form_action: "https://formspree.io/f/your-form-id"
 noindex: true
 
 # For https://USERNAME.github.io/REPO-NAME set baseurl: "/REPO-NAME". For USERNAME.github.io leave it empty.
-url: ""
+url: "https://northandsierra.ca"
 baseurl: ""
 
 exclude: [README.md, Gemfile, Gemfile.lock, vendor]
