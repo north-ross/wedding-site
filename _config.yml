@@ -11,10 +11,11 @@ colorway: navy
 hero_image: /assets/images/hero.jpg
 hero_alt: Sierra and North
 
-story_heading: Our Story
+story_heading: Welcome!
 story_text: >-
-  Our journey began with a chance meeting and quickly grew into something
-  special. Replace this with a few sentences of your own.
+  We first met ten years ago when we worked at Camp Thunderbird.
+  Since then we've done a lot of walking and living in different places. 
+  We've met a lot of special people along the way, and we can't wait to celebrate with all of you!
 
 # Static sites need a form backend. Make a free form at formspree.io and paste its URL here.
 rsvp_form_action: "https://formspree.io/f/your-form-id"
