@@ -53,6 +53,15 @@ img{max-width:100%}
 .member img{width:200px;height:200px;object-fit:cover;flex:none}
 .button{display:inline-block;background:var(--accent);color:#fff;font:400 1.05rem/1 var(--display);letter-spacing:.15em;padding:.85rem 1.4rem;border:0;text-decoration:none;cursor:pointer}
 .button:hover,.button:focus-visible{filter:brightness(.88)}
+.with-image {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  flex-wrap: wrap;          /* stacks on narrow screens */
+  flex: 0 1 400px;
+} 
+.with-image .text { flex: 1 1 20rem; align-items: center; }
+.with-image img   { flex: 0 1 15rem; max-width: 100%; height: auto; }
 
 /* FAQ */
 details{text-align:left;padding:1rem 0;border-bottom:1px solid color-mix(in srgb,var(--fg) 30%,transparent)}
