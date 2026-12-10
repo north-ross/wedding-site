@@ -9,7 +9,7 @@ colorway: navy
 
 # Drop your photo into assets/images/ and point this at it
 hero_image: /assets/images/hero.jpg
-hero_alt: Sierra and North
+hero_alt: Sierra and North. Test
 
 story_heading: Welcome!
 story_text: >-
