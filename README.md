@@ -1,3 +1,8 @@
+# Wedding invite page
+What are you looking for here anyways?
+
+I had to make it public to make the hosting free
+
 # Wedding site (Jekyll, GitHub Pages)
 
 Run locally: `bundle install && bundle exec jekyll serve` then open http://localhost:4000
