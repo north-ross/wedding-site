@@ -1,20 +1,21 @@
-- title: Welcome Party
-  date: 2028-05-26
-  time: "4:00 PM"
-  venue: Cape Cod Grill
-  address: "26 Claflin Landing, Chatham, MA 02633"
-  description: Appetizers and drinks the evening before. Come say hello!
+- title: Picnic Lunch
+  date: 2027-09-25
+  time: "12:00 PM"
+  end_time: "4:00 PM"
+  venue: Camp Thunderbird
+  address: "5040 Glinz Lake Rd, Sooke, BC, V9Z 0E3"
+  description: We can hang out and have a nice lunch outside together before the ceremony
 - title: Wedding Ceremony & Reception
-  date: 2028-05-27
-  time: "4:30 PM"
+  date: 2027-09-25
+  time: "4:00 PM"
   end_time: "10:00 PM"
-  venue: The Beach Club at Cape Cod
-  address: "Red River Beach, Harwich, MA 02646"
-  description: The ceremony begins promptly at 4:30 PM. Please arrive early.
-- title: Farewell Breakfast
-  date: 2028-05-28
-  time: "10:00 AM"
+  venue: Camp Thunderbird
+  address: "5040 Glinz Lake Rd, Sooke, BC, V9Z 0E3"
+  description: The ceremony will begin at 4:00PM at the 500-year old tree, we will all walk together to the campfire circle.
+- title: Morning swim and sauna
+  date: 2028-09-26
+  time: "9:00 AM"
   end_time: "1:00 PM"
-  venue: The Beach Club at Cape Cod
-  address: "Red River Beach, Harwich, MA 02646"
-  description: Light breakfast and coffee on the deck before everyone heads home.
+  venue: Camp Thunderbird waterfront
+  address: "5040 Glinz Lake Rd, Sooke, BC, V9Z 0E3"
+  description: You can look forward to this if you're staying overnight at camp with us. Hyvää löylyä!

@@ -1,0 +1,12 @@
+---
+layout: page
+title: About Camp Thunderbird
+permalink: /venue/
+---
+{% for t in site.data.venue %}
+<article class="card">
+  <h3>{{ t.title }}</h3>
+  {{ t.body | markdownify }}
+  {% if t.link_url %}<p><a class="button" href="{{ t.link_url }}">{{ t.link_text | default: "Visit Website" }}</a></p>{% endif %}
+</article>
+{% endfor %}
