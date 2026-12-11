@@ -3,11 +3,12 @@ layout: page
 title: Events
 permalink: /events/
 ---
+<h3>Address: 5040 Glinz Lake Rd, Sooke, BC, V9Z 0E3</h3>
 {% for e in site.data.events %}
 <article class="card">
   <h3>{{ e.title }}</h3>
   <p class="meta">{{ e.date | date: "%A, %B %-d" }}, {{ e.time }}{% if e.end_time %} to {{ e.end_time }}{% endif %}</p>
-  <p><strong>{{ e.venue }}</strong><br>{{ e.address }}</p>
+  <p><strong>{{ e.venue }}</strong></p>
   {{ e.description | markdownify }}
 </article>
 {% endfor %}
