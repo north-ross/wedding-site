@@ -19,13 +19,13 @@
   venue: Hyas House
   address: "5040 Glinz Lake Rd, Sooke, BC, V9Z 0E3"
   description: After the ceremony, we'll meet up at Hyas for some good food and a little party!
-  - title: Dinner & Dance
+- title: Sleepover at Camp
   date: 2027-09-25
   time: "Saturday night"
   venue: in the cabins
   address: "5040 Glinz Lake Rd, Sooke, BC, V9Z 0E3"
   description: We welcome you to stay the night in one of the camp cabins after the party!
-  - title: Morning swim and sauna
+- title: Morning swim and sauna
   date: 2027-09-26
   time: "9:00 AM"
   end_time: "11:00 AM"
