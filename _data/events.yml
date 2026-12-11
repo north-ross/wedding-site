@@ -3,32 +3,21 @@
   time: "12:00 PM"
   end_time: "4:00 PM"
   venue: by the lake
-  address: "5040 Glinz Lake Rd, Sooke, BC, V9Z 0E3"
   description: We can hang out and have a nice lunch outside together before the ceremony
 - title: Wedding Ceremony & Reception
   date: 2027-09-25
   time: "4:00 PM"
   end_time: "10:00 PM"
   venue: Meet at the 500-Year Old Tree
-  address: "5040 Glinz Lake Rd, Sooke, BC, V9Z 0E3"
-  description: The ceremony will begin at 4:00PM at the 500-year old tree, we will all walk together to the campfire circle.
-- title: Dinner & Dance
-  date: 2027-09-25
-  time: "5:00 PM"
-  end_time: "10:00 PM"
-  venue: Hyas House
-  address: "5040 Glinz Lake Rd, Sooke, BC, V9Z 0E3"
-  description: After the ceremony, we'll meet up at Hyas for some good food and a little party!
+  description: The ceremony will begin at 4:00PM at the 500-year old tree, we will all walk together to the campfire circle.Afterwards, we'll head to Hyas hall for some good food and a little party!
 - title: Sleepover at Camp
   date: 2027-09-25
   time: "Saturday night"
   venue: in the cabins
-  address: "5040 Glinz Lake Rd, Sooke, BC, V9Z 0E3"
   description: We welcome you to stay the night in one of the camp cabins after the party!
 - title: Morning swim and sauna
   date: 2027-09-26
   time: "9:00 AM"
   end_time: "11:00 AM"
   venue: by the lake
-  address: "5040 Glinz Lake Rd, Sooke, BC, V9Z 0E3"
   description: You can look forward to this if you're staying overnight at camp with us. Hyvää löylyä!
