@@ -56,7 +56,7 @@ img{max-width:100%}
 .with-image {
   display: flex;
   gap: 1.5rem;
-  align-items: flex-start;
+  align-items: center;
   flex-wrap: wrap;          /* stacks on narrow screens */
   flex: 0 1 400px;
 } 
