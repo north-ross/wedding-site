@@ -1,7 +1,7 @@
 - {title: home, url: /}
-- {title: rsvp, url: /rsvp/}
-- {title: events, url: /events/}
-- {title: travel & accommodations, url: /travel/}
+- {title: schedule, url: /schedule/}
+- {title: stay at camp, url: /accommodations/}
 - {title: about the venue, url: /venue/}
-- {title: gifts, url: /registry/}
+- {title: gifts, url: /gifts/}
 - {title: faq, url: /faq/}
+- {title: rsvp, url: /rsvp/}
