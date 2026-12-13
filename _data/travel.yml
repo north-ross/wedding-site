@@ -4,7 +4,11 @@
     
     The cabins are all rustic and cosy, but some are more accessible than others. Please let us know in the RSVP for what type of cabin you would prefer, and we will do our best to accommodate your needs. If you have any questions about the cabins or accessibility, please reach out to us and we can help you figure out what will work best for you.
     
-    pictures of cabins here
+    <div class="cabin-gallery" aria-label="Cabin photos">
+      <img class="cabin-photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSws-aSWBgWIhlAj-cbX7TqUPsdQtReEY4vRY1zvO_kQ&amp;s" alt="Cabin photo 1">
+      <img class="cabin-photo" src="https://viwps.ca/wp-content/uploads/2025/04/IMG_4673-3.jpg" alt="Cabin photo 2">
+      <img class="cabin-photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRONqnO9qGYdRtEG1AXUlENhj4p733O7Lt1mS6IQN2K0uD4U2GMCTBSqA&amp;s=10" alt="Cabin photo 3">
+    </div>
 
     To help us cover the cost of the cabins and meals, we're asking for a contribution of 50-75$ per person for those staying overnight(kids stay for free). This is a suggested donation, but we really want everyone to have the opportunity to stay if they want to, so if the cost is an issue for you just let us know and we'll cover it for you <3
     
