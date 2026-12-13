@@ -3,11 +3,18 @@ layout: page
 title: Gift Registry
 permalink: /registry/
 ---
-<p>We're just happy if you come! But if you feel like it, you could buy us one of these things or contribute to our honeymoon fund.</p>
-<p>We would also appreciate if you want to donate to Camp Thunderbird. Write more about this</p>
-{% for r in site.data.registry %}
-<article class="card">
-  <h3>{{ r.name }}</h3>
-  <p><a class="button" href="{{ r.url }}">View Registry</a></p>
-</article>
-{% endfor %}
+<p>We're just happy if you come! But if you feel like it, you could contribute to our honeymoon fund.</p>
+<div class="registry-grid">
+  <article class="card registry-card">
+    <h3>North & Sierra's Honeymoon</h3>
+  <p>If you'd like to give to us directly you're welcome to contribute to our honeymoon fund! You can be sure we'll put it to good use, somewhere in the mountains.</p>
+    <p>We're happy to accept cash, or you can etransfer sierra.s.mueller@gmail.com to buy us a nice meal on our trip.</p>
+  </p>
+  </article>
+
+  <article class="card registry-card">
+    <h3>Donate to Camp</h3>
+    <p>Giving a donation to Camp Thunderbird would also be a very sweet gift for us. They work hard every year to give meaningful experiences to kids on the island, and they rely heavily on support from the community. Everything helps, and we would be thrilled if you feel like giving to camp on our behalf!</p>
+    <p><a class="button" href="https://ca.apm.activecommunities.com/vancouverislandy/ActiveNet_Home/onlineDonationDetail.sdi?oc=ShoppingCart&amp;campaign_id=4&amp;online=true&amp;sdireqauth=1587679598499">Donate</a></p>
+  </article>
+</div>
