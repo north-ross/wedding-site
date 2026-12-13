@@ -48,8 +48,10 @@ img{max-width:100%}
 .divider{height:1px;margin:1.2rem auto 2rem;max-width:300px;background:linear-gradient(90deg,transparent,var(--fg),transparent);opacity:.5}
 .card{margin:0 0 2.5rem}
 .card h3,.member h3{font:700 1.3rem/1.3 var(--display);text-transform:uppercase;letter-spacing:.08em;margin:.2rem 0}
-.registry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;margin-top:.5rem}
-.registry-card{margin:0;padding:0 1.25rem}
+.registry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:.5rem}
+.registry-card{margin:0;padding:0 2rem}
+.registry-card:first-child{padding-left:0}
+.registry-card:last-child{padding-right:0;border-left:1px solid color-mix(in srgb,var(--fg) 35%,transparent)}
 .registry-card p{margin:.8rem 0}
 .meta{margin:.2rem 0 .6rem;font-size:1.1rem}
 .member{display:flex;gap:1.5rem;align-items:center;text-align:left;margin:0 0 2.5rem}
@@ -86,5 +88,6 @@ footer{margin:3rem 0 2rem;font-size:1rem;opacity:.8}
   .name{font-size:2.4rem}
   .member{flex-direction:column;text-align:center}
   .registry-grid{grid-template-columns:1fr;gap:1.5rem}
+  .registry-card,.registry-card:first-child,.registry-card:last-child{padding:0;border-left:0}
   .nav{gap:.3rem 1rem;font-size:1rem}
 }
