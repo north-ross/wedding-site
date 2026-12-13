@@ -9,14 +9,13 @@
 
     <div class="with-image">
       <div class="text">
-      The camp has a few different kinds of cabins to stay in, plus a big dining hall where we will have our dinner and reception. 
+      <p>The camp has a few different kinds of cabins to stay in, plus a big dining hall where we will have our dinner and reception. </p>
+      <p><a class="button" href="https://vancouverislandy.com/program-services/about-outdoor-centre/">More about Camp</a></p>
       </div><div>
-        <img src="assets/images/TBird Sign.jpg">
+        <img src="/assets/images/TBird Sign.jpg" width=350>
       </div>
     </div>
 
-  link_text: More about Camp
-  link_url: https://vancouverislandy.com/program-services/about-outdoor-centre/
 - title: Our story
   body: |
     We first met eachother when we both worked at Camp Thunderbird, in the summer of 2017. This place marked the very beginning of all our adventures! Sierra had a plan to hike the Pacific Crest Trail the following spring, and after knowing eachother for just one summer, North decided to postpone his second year of university so that we could spend six months hiking the trail together.

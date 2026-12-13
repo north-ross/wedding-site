@@ -60,7 +60,7 @@ img{max-width:100%}
   flex-wrap: wrap;          /* stacks on narrow screens */
   flex: 0 1 400px;
 } 
-.with-image .text { flex: 1 1 20rem; align-items: center; }
+.with-image .text { flex: 1 1 20rem; }
 .with-image img   { flex: 0 1 15rem; max-width: 100%; height: auto; }
 
 /* FAQ */
